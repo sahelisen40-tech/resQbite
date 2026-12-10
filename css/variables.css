@@ -1,0 +1,213 @@
+/* ==========================================================
+   RESQBITE DESIGN SYSTEM
+   Author : Saheli Sen
+========================================================== */
+
+:root {
+  /* ======================================================
+       COLORS
+    ====================================================== */
+
+  --primary: #22c55e;
+
+  --primary-dark: #15803d;
+
+  --primary-light: #dcfce7;
+
+  --secondary: #f59e0b;
+
+  --danger: #ef4444;
+
+  --white: #ffffff;
+
+  --black: #111827;
+
+  --text: #374151;
+
+  --text-light: #6b7280;
+
+  --background: #f8fafc;
+
+  --surface: #ffffff;
+
+  --border: #e5e7eb;
+
+  /* ======================================================
+       GRADIENTS
+    ====================================================== */
+
+  --gradient-primary: linear-gradient(135deg, #22c55e, #16a34a);
+
+  --gradient-hero: linear-gradient(135deg, #dcfce7, #ffffff);
+
+  /* ======================================================
+       SHADOWS
+    ====================================================== */
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.12);
+
+  --shadow-lg: 0 25px 50px rgba(0, 0, 0, 0.18);
+
+  /* ======================================================
+       BORDER RADIUS
+    ====================================================== */
+
+  --radius-sm: 8px;
+
+  --radius-md: 16px;
+
+  --radius-lg: 24px;
+
+  --radius-xl: 40px;
+
+  /* ======================================================
+       FONT
+    ====================================================== */
+
+  --font: "Poppins", sans-serif;
+
+  /* ======================================================
+       SPACING
+    ====================================================== */
+
+  --section-padding: 100px;
+
+  --container-width: 1200px;
+
+  /* ======================================================
+       TRANSITIONS
+    ====================================================== */
+
+  --transition: 0.35s ease;
+}
+/*DArK MODE*/
+body.dark {
+  --background: #0f172a;
+
+  --surface: #1e293b;
+
+  --white: #1e293b;
+
+  --black: #ffffff;
+
+  --text: #e2e8f0;
+
+  --text-light: #94a3b8;
+
+  --border: #334155;
+}
+/* RESET */
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+
+  background: var(--background);
+
+  color: var(--text);
+
+  overflow-x: hidden;
+
+  line-height: 1.6;
+
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+img {
+  display: block;
+
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+
+  cursor: pointer;
+
+  border: none;
+}
+
+input,
+select {
+  font-family: inherit;
+
+  outline: none;
+}
+/*CONTAINER*/
+.container {
+  width: min(92%, var(--container-width));
+
+  margin: auto;
+}
+/*section*/
+.section {
+  padding: var(--section-padding) 0;
+}
+/*titles*/
+.section-header {
+  text-align: center;
+
+  margin-bottom: 60px;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+
+  color: var(--black);
+
+  margin-bottom: 15px;
+}
+
+.section-header p {
+  max-width: 650px;
+
+  margin: auto;
+
+  color: var(--text-light);
+}
+/*skip link*/
+.skip-link {
+  position: absolute;
+
+  left: -999px;
+
+  top: 15px;
+
+  background: var(--primary);
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 10px;
+}
+
+.skip-link:focus {
+  left: 20px;
+
+  z-index: 10000;
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Cheese Pizza Slice Box",
+    "restaurant": "Pizza Hub",
+    "category": "Pizza",
+    "price": 69,
+    "discount": 60,
+    "pickup": "Before 9 PM",
+    "badge": "Pickup Soon",
+    "badgeClass": "soon",
+    "image": "images/pizza.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Bakery Surprise Box",
+    "restaurant": "Sweet Oven",
+    "category": "Bakery",
+    "price": 79,
+    "discount": 65,
+    "pickup": "Before 7 PM",
+    "badge": "Last Chance",
+    "badgeClass": "last",
+    "image": "images/cakes.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Veg Thali",
+    "restaurant": "Green Bowl",
+    "category": "Lunch",
+    "price": 59,
+    "discount": 55,
+    "pickup": "Before 8 PM",
+    "badge": "Fresh",
+    "badgeClass": "fresh",
+    "image": "images/thali.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Biryani",
+    "restaurant": "Royal Kitchen",
+    "category": "Lunch",
+    "price": 99,
+    "discount": 50,
+    "pickup": "Before 10 PM",
+    "badge": "Popular",
+    "badgeClass": "fresh",
+    "image": "images/chickenbiryani.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Chocolate Cake Box",
+    "restaurant": "Cake World",
+    "category": "Dessert",
+    "price": 89,
+    "discount": 45,
+    "pickup": "Before 6 PM",
+    "badge": "Limited",
+    "badgeClass": "soon",
+    "image": "images/chocobox.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Veg Fried Rice",
+    "restaurant": "China Bowl",
+    "category": "Lunch",
+    "price": 65,
+    "discount": 55,
+    "pickup": "Before 8 PM",
+    "badge": "Fresh",
+    "badgeClass": "fresh",
+    "image": "images/vegfriedrice.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Paneer Roll",
+    "restaurant": "Roll Express",
+    "category": "Snacks",
+    "price": 45,
+    "discount": 50,
+    "pickup": "Before 9 PM",
+    "badge": "Best Seller",
+    "badgeClass": "soon",
+    "image": "images/paneerroll.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Fruit Salad Box",
+    "restaurant": "Healthy Bites",
+    "category": "Healthy",
+    "price": 55,
+    "discount": 40,
+    "pickup": "Before 7 PM",
+    "badge": "Healthy",
+    "badgeClass": "fresh",
+    "image": "images/fruit-salad.jpg"
+  }
+]

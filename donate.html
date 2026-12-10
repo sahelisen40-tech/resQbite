@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Donate Food | ResQBite</title>
+
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container navbar">
+        <a href="index.html" class="logo"> 🌱 ResQBite </a>
+
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="meals.html">Meals</a></li>
+
+            <li><a href="donate.html" class="active">Donate</a></li>
+
+            <li><a href="impact.html">Impact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Donate Surplus Food</h1>
+
+          <p>
+            Turn surplus food into hope. Restaurants, bakeries, grocery stores
+            and households can help reduce food waste while earning Green
+            Points.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="donor-options">
+            <article class="donor-card">
+              <h2>🍽 Restaurant / Bakery</h2>
+
+              <p>
+                List unsold meals before closing time. Earn Green Points for
+                every successful pickup.
+              </p>
+            </article>
+
+            <article class="donor-card">
+              <h2>🏠 Household</h2>
+
+              <p>
+                Donate safe leftover food from celebrations or family events.
+              </p>
+            </article>
+
+            <article class="donor-card">
+              <h2>🛒 Grocery Store</h2>
+
+              <p>
+                Sell products nearing expiry at discounted prices instead of
+                wasting them.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <form id="donationForm" class="donation-form">
+            <h2>Food Listing</h2>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label> Donor Type </label>
+
+                <select id="donorType">
+                  <option>Restaurant</option>
+
+                  <option>Bakery</option>
+
+                  <option>Household</option>
+
+                  <option>Grocery Store</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label> Food Name </label>
+
+                <input
+                  type="text"
+                  name="foodName"
+                  placeholder="Example: Veg Biryani"
+                />
+              </div>
+
+              <div class="form-group">
+                <label> Category </label>
+
+                <select>
+                  <option>Lunch</option>
+
+                  <option>Dinner</option>
+
+                  <option>Bakery</option>
+
+                  <option>Dessert</option>
+
+                  <option>Snacks</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label> Quantity </label>
+
+                <input type="number" name="quantity" placeholder="20" />
+              </div>
+
+              <div class="form-group">
+                <label> Original Price (₹) </label>
+
+                <input type="number" name="originalPrice" />
+              </div>
+
+              <div class="form-group">
+                <label> Discounted Price (₹) </label>
+
+                <input type="number" name="discountPrice" />
+              </div>
+
+              <div class="form-group">
+                <label> Pickup Deadline </label>
+
+                <input type="datetime-local" />
+              </div>
+
+              <div class="form-group">
+                <label> Expiry Date </label>
+
+                <input type="date" />
+              </div>
+
+              <div class="form-group full-width">
+                <label> Pickup Address </label>
+
+                <textarea rows="4"></textarea>
+              </div>
+
+              <div class="form-group full-width">
+                <label> Description </label>
+
+                <textarea
+                  name="description"
+                  rows="4"
+                  placeholder="Describe the food, ingredients, allergens, freshness, etc."
+                ></textarea>
+              </div>
+
+              <div class="form-group full-width">
+                <label> Upload Food Images </label>
+
+                <input type="file" accept="image/*" multiple />
+              </div>
+            </div>
+
+            <button class="primary-btn">Submit Listing</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="reward-box">
+            <h2>🌱 Estimated Green Points</h2>
+
+            <h1 id="greenPoints">0 Points</h1>
+
+            <p>
+              Green Points increase with food quantity, freshness and successful
+              pickups.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Food Safety Guidelines</h2>
+
+          <div class="guidelines">
+            <div>✅ Freshly prepared food only</div>
+
+            <div>✅ Proper packaging required</div>
+
+            <div>✅ Mention allergens clearly</div>
+
+            <div>✅ Upload actual food photos</div>
+
+            <div>✅ Pickup before expiry</div>
+
+            <div>❌ No spoiled food</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Frequently Asked Questions</h2>
+
+          <div class="faq">
+            <details>
+              <summary>Who can donate?</summary>
+
+              <p>Restaurants, bakeries, grocery stores and households.</p>
+            </details>
+
+            <details>
+              <summary>How are Green Points earned?</summary>
+
+              <p>
+                Successful pickups reward donors with Green Points which can
+                later be exchanged for rewards.
+              </p>
+            </details>
+
+            <details>
+              <summary>How is food quality maintained?</summary>
+
+              <p>
+                Listings are reviewed and users can report unsafe food. Future
+                AI moderation will help detect spam and suspicious listings.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 ResQBite</p>
+      </div>
+    </footer>
+
+    <script src="js/donate.js"></script>
+  </body>
+</html>
